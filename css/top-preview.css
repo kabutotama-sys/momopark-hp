@@ -268,20 +268,27 @@
   font-size: clamp(15px, 1.4vw, 22px); text-align: center;
 }
 @media (min-width: 768px) { .mp-feature span { white-space: nowrap; } }
+/* アイコン：縦横比を保ったまま、見た目の面積が揃うように --w / --h（HTML側）で大きさを決める */
+.mp-feature { --s: clamp(64px, 6.6vw, 100px); }
+.mp-feature img {
+  flex: none; display: block;
+  width: calc(var(--s) * var(--w, 1)); height: calc(var(--s) * var(--h, 1));
+  object-fit: contain;
+  filter: drop-shadow(0 4px 4px rgba(90, 60, 40, .18));
+}
 .mp-feature.green { --edge: #a9e46c; --edge-deep: #86c94a; }
 .mp-feature.blue  { --edge: #8fd3f7; --edge-deep: #63b9e6; }
-.mp-feature img { height: clamp(64px, 6.4vw, 96px); width: auto; max-width: 44%; flex: none; object-fit: contain; }
-.mp-feature img.car { height: clamp(66px, 6.6vw, 100px); max-width: 58%; filter: drop-shadow(0 4px 4px rgba(60, 70, 80, .22)); }
 .mp-feature br.pc-hide { display: none; }
 
 /* =========================================================
    タブレット
    ========================================================= */
 @media (max-width: 1199px) {
+  .mp-feature { --s: clamp(54px, 7vw, 76px); }
+  /* 縦並びのときは、アイコンの高さの差を上下の余白で吸収して文字の位置を揃える */
+  .mp-feature img { margin-block: calc((1.074 - var(--h, 1)) * var(--s) / 2); }
   .mp-header-cta { font-size: 16px; padding: 8px 20px; min-height: 48px; }
   .mp-feature { flex-direction: column; gap: 6px; border-radius: 32px; padding: 12px 8px; }
-  .mp-feature img { max-width: 90%; }
-  .mp-feature img.car { max-width: 92%; }
 }
 @media (max-width: 1023px) {
   .mp-hero-inner { grid-template-columns: 1fr 1fr; }
@@ -327,6 +334,7 @@
     white-space: normal; flex-wrap: wrap; text-align: center;
   }
 
+  .mp-feature { --s: clamp(40px, 12.5vw, 54px); }
   .mp-features { margin-top: -22px; border-radius: 28px 28px 0 0; }
   .mp-feature-strip { gap: 6px; padding: 16px 8px 20px; }
   .mp-feature {
@@ -335,14 +343,12 @@
     font-size: 13px; line-height: 1.4; overflow-wrap: anywhere;
     box-shadow: inset 0 2px 1px #fff, inset 0 -3px 3px rgba(200,150,90,.14), 0 0 0 2px #fff, 0 4px 0 var(--edge-deep), 0 8px 10px rgba(138,94,62,.12);
   }
-  .mp-feature img { height: clamp(44px, 13vw, 58px); width: auto; max-width: 100%; }
-  .mp-feature img.car { height: clamp(40px, 12vw, 54px); max-width: 100%; }
   .mp-feature br.pc-hide { display: inline; }
 }
 @media (max-width: 359px) {
+  .mp-feature { --s: 40px; }
   .mp-feature-strip { gap: 4px; padding-left: 6px; padding-right: 6px; }
   .mp-feature { font-size: 13px; letter-spacing: -.04em; }
-  .mp-feature img, .mp-feature img.car { height: 40px; }
 }
 @media (min-width: 768px) {
   .mp-mobile-menu { display: none !important; }
