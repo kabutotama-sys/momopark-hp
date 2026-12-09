@@ -2,6 +2,11 @@
 (function () {
   'use strict';
 
+  // ---------- ぷっくり文字：白フチ用に文字をコピー ----------
+  document.querySelectorAll('.puffy').forEach(function (el) {
+    el.setAttribute('data-text', el.textContent);
+  });
+
   // ---------- スマホメニューの開閉 ----------
   const menuButton = document.getElementById('menuButton');
   const mobileMenu = document.getElementById('mobileMenu');
