@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <defs>
+    <radialGradient id="skin" cx=".42" cy=".35" r=".7"><stop offset="0" stop-color="#fff1e2"/><stop offset=".7" stop-color="#ffd2ac"/><stop offset="1" stop-color="#f2b285"/></radialGradient>
+    <linearGradient id="hairB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8743d"/><stop offset=".55" stop-color="#7a4019"/><stop offset="1" stop-color="#5a2c10"/></linearGradient>
+    <linearGradient id="hairG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8622f"/><stop offset=".55" stop-color="#6e3713"/><stop offset="1" stop-color="#4f240b"/></linearGradient>
+    <radialGradient id="bow" cx=".4" cy=".3"><stop offset="0" stop-color="#ffc2e0"/><stop offset=".6" stop-color="#ff4f9e"/><stop offset="1" stop-color="#d81470"/></radialGradient>
+    <filter id="sh" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#6b3a1f" flood-opacity=".28"/></filter>
+  </defs>
+  <g filter="url(#sh)">
+    <!-- 男の子 -->
+    <ellipse cx="22" cy="86" rx="10" ry="13" fill="url(#skin)" stroke="#d99a6c" stroke-width="2"/>
+    <circle cx="66" cy="82" r="48" fill="url(#skin)" stroke="#d99a6c" stroke-width="2.5"/>
+    <path d="M18 78 Q14 30 64 30 Q114 28 114 76 Q100 70 92 56 Q78 70 52 62 Q38 74 18 78Z" fill="url(#hairB)"/>
+    <path d="M40 44 Q58 34 82 38" stroke="#e0a46c" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"/>
+    <ellipse cx="50" cy="86" rx="5.5" ry="7.5" fill="#3a1d0c"/><ellipse cx="84" cy="86" rx="5.5" ry="7.5" fill="#3a1d0c"/>
+    <circle cx="52" cy="83" r="2" fill="#fff"/><circle cx="86" cy="83" r="2" fill="#fff"/>
+    <ellipse cx="36" cy="102" rx="9" ry="5.5" fill="#ff9fb0" opacity=".85"/><ellipse cx="98" cy="102" rx="9" ry="5.5" fill="#ff9fb0" opacity=".85"/>
+    <path d="M54 104 Q67 118 80 104 Q67 108 54 104Z" fill="#e0405a" stroke="#a82a3c" stroke-width="2" stroke-linejoin="round"/>
+    <!-- 女の子 -->
+    <circle cx="100" cy="60" r="12" fill="url(#hairG)"/>
+    <circle cx="184" cy="66" r="12" fill="url(#hairG)"/>
+    <circle cx="142" cy="90" r="44" fill="url(#skin)" stroke="#d99a6c" stroke-width="2.5"/>
+    <path d="M98 92 Q92 42 142 42 Q192 42 186 92 Q176 74 168 70 Q150 80 120 72 Q106 80 98 92Z" fill="url(#hairG)"/>
+    <path d="M118 54 Q134 46 154 49" stroke="#d89458" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"/>
+    <path d="M170 42 L158 30 Q154 44 166 48Z M170 42 L184 32 Q188 46 174 48Z" fill="url(#bow)" stroke="#c01060" stroke-width="1.5"/>
+    <circle cx="170" cy="44" r="5" fill="#ff4f9e" stroke="#c01060" stroke-width="1.5"/>
+    <ellipse cx="128" cy="94" rx="5" ry="7" fill="#3a1d0c"/><ellipse cx="158" cy="94" rx="5" ry="7" fill="#3a1d0c"/>
+    <circle cx="130" cy="91" r="1.9" fill="#fff"/><circle cx="160" cy="91" r="1.9" fill="#fff"/>
+    <ellipse cx="116" cy="108" rx="8" ry="5" fill="#ff9fb0" opacity=".85"/><ellipse cx="170" cy="108" rx="8" ry="5" fill="#ff9fb0" opacity=".85"/>
+    <path d="M131 110 Q143 122 155 110 Q143 114 131 110Z" fill="#e0405a" stroke="#a82a3c" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+</svg>

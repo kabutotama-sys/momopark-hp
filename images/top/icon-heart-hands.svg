@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <defs>
+    <radialGradient id="heart" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#ffc4e0"/><stop offset=".45" stop-color="#ff3f95"/><stop offset="1" stop-color="#c3005a"/></radialGradient>
+    <linearGradient id="hand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0e0"/><stop offset="1" stop-color="#f7c39a"/></linearGradient>
+    <filter id="sh" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#8a3355" flood-opacity=".28"/></filter>
+  </defs>
+  <g filter="url(#sh)" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M100 96 C62 74 44 54 48 32 C52 12 78 6 92 22 Q97 27 100 34 Q103 27 108 22 C122 6 148 12 152 32 C156 54 138 74 100 96Z" fill="url(#heart)" stroke="#fff" stroke-width="3"/>
+    <ellipse cx="72" cy="30" rx="12" ry="7" fill="#fff" opacity=".75" transform="rotate(-30 72 30)"/>
+    <circle cx="88" cy="22" r="3" fill="#fff" opacity=".8"/>
+    <path d="M96 142 L56 124 Q30 110 24 78 Q24 66 34 72 L48 96 Q54 104 70 106 L48 86 Q44 76 56 78 L96 108Z" fill="url(#hand)" stroke="#e2a173" stroke-width="2.5"/>
+    <path d="M104 142 L144 124 Q170 110 176 78 Q176 66 166 72 L152 96 Q146 104 130 106 L152 86 Q156 76 144 78 L104 108Z" fill="url(#hand)" stroke="#e2a173" stroke-width="2.5"/>
+  </g>
+</svg>
