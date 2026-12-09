@@ -271,7 +271,7 @@
 .mp-feature.green { --edge: #a9e46c; --edge-deep: #86c94a; }
 .mp-feature.blue  { --edge: #8fd3f7; --edge-deep: #63b9e6; }
 .mp-feature img { height: clamp(64px, 6.4vw, 96px); width: auto; max-width: 44%; flex: none; object-fit: contain; }
-.mp-feature img.car { height: clamp(62px, 6.4vw, 96px); max-width: 54%; }
+.mp-feature img.car { height: clamp(66px, 6.6vw, 100px); max-width: 58%; filter: drop-shadow(0 4px 4px rgba(60, 70, 80, .22)); }
 .mp-feature br.pc-hide { display: none; }
 
 /* =========================================================
@@ -336,7 +336,7 @@
     box-shadow: inset 0 2px 1px #fff, inset 0 -3px 3px rgba(200,150,90,.14), 0 0 0 2px #fff, 0 4px 0 var(--edge-deep), 0 8px 10px rgba(138,94,62,.12);
   }
   .mp-feature img { height: clamp(44px, 13vw, 58px); width: auto; max-width: 100%; }
-  .mp-feature img.car { height: clamp(40px, 11.5vw, 52px); max-width: 100%; }
+  .mp-feature img.car { height: clamp(40px, 12vw, 54px); max-width: 100%; }
   .mp-feature br.pc-hide { display: inline; }
 }
 @media (max-width: 359px) {
