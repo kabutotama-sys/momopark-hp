@@ -379,3 +379,51 @@
 @media (prefers-reduced-motion: reduce) {
   .resin-button { transition: none; }
 }
+
+/* =========================================================
+   画像素材（ロゴ・主見出し・ボタン土台）　※文字はHTMLのまま
+   ========================================================= */
+/* ロゴ画像（alt="ももパーク"） */
+.mp-logo-img { display: block; width: clamp(200px, 19vw, 300px); height: auto; }
+
+/* 主見出し画像（h1 の中の img。alt="好きが、未来をつくる。"） */
+.mp-title.mp-title-img { margin: 10px 0 18px; line-height: 0; white-space: normal; }
+.mp-title-img img { display: block; width: min(600px, 100%); height: auto; }
+@media (min-width: 1200px) { .mp-title-img img { width: clamp(520px, 40vw, 600px); } }
+
+/* ボタン土台画像：左右の丸い端は伸ばさず、真ん中だけ伸ばす（border-image） */
+.img-button {
+  --h: clamp(62px, 4.8vw, 74px);
+  --capr: .7;                                  /* 端の幅＝高さ×0.7（素材の端と同じ比率なので歪まない） */
+  --cap: calc(var(--h) * var(--capr));
+  position: relative; box-sizing: border-box;
+  display: inline-flex; align-items: center; align-content: center; justify-content: center; flex-wrap: wrap; row-gap: 0;
+  height: var(--h); width: clamp(260px, 23vw, 350px); padding: 0 0 3px;
+  border-style: solid; border-width: 0 var(--cap); border-radius: 999px;
+  border-image-slice: 0 calc(220 * var(--capr)) fill;  /* 素材は高さ220pxに統一 */
+  border-image-repeat: stretch;
+  color: #fff; font-weight: 900; font-size: clamp(18px, 1.55vw, 23px); line-height: 1.25; letter-spacing: .03em;
+  text-decoration: none; text-align: center; white-space: nowrap;
+  transition: transform .15s ease, filter .15s ease;
+}
+.img-button.green { border-image-source: url("../images/top/resin-btn-green.webp"); text-shadow: 0 1px 0 rgba(0,0,0,.1), 0 2px 3px rgba(30, 90, 0, .65); }
+.img-button.pink  { border-image-source: url("../images/top/resin-btn-pink.webp");  text-shadow: 0 1px 0 rgba(0,0,0,.1), 0 2px 3px rgba(150, 0, 60, .6); }
+.img-button .nw { display: inline-block; white-space: nowrap; }
+.img-button:hover { transform: translateY(-2px); filter: brightness(1.05) saturate(1.05); }
+.img-button:active { transform: translateY(2px); filter: brightness(.97); }
+.img-button:focus-visible { outline: 3px solid #492d24; outline-offset: 4px; }
+
+@media (max-width: 1199px) {
+  .mp-cta-row .img-button { flex: 1 1 0; width: auto; min-width: 0; --h: 66px; --capr: .5; font-size: clamp(14px, 1.7vw, 18px); line-height: 1.2; white-space: normal; }
+}
+@media (max-width: 767px) {
+  .mp-logo-img { width: clamp(128px, 40vw, 176px); }
+  .mp-title.mp-title-img { margin: 6px auto 0; }
+  .mp-title-img img { width: 100%; max-width: 480px; margin: 0 auto; }
+  .mp-cta-row .img-button {
+    --h: 66px; --capr: .5;                     /* スマホは端を細めにして文字の幅を確保 */
+    font-size: clamp(14px, 4.1vw, 17px); line-height: 1.2;
+    white-space: normal; padding-bottom: 3px;
+  }
+}
+@media (prefers-reduced-motion: reduce) { .img-button { transition: none; } }
