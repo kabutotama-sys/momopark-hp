@@ -43,6 +43,7 @@
   <!-- 新トップ（ヘッダー・ヒーロー・4特徴）専用 -->
   <link rel="stylesheet" href="css/top-preview.css">
   <link rel="stylesheet" href="css/preview-lower.css">
+  <link rel="stylesheet" href="css/preview-bottom.css">
 </head>
 <body class="mp-page bg-cream text-cocoa font-sans antialiased">
 
@@ -329,121 +330,132 @@
       </div>
     </section>
 
-    <!-- ===================== 支援内容 ===================== -->
-    <section id="support" class="scroll-mt-24 py-16 md:py-24">
-      <div class="mx-auto max-w-6xl px-4">
-        <div class="section-title">
-          <p class="en">SUPPORT</p>
-          <h2><span class="puffy puffy-pink">支援内容</span></h2>
-        </div>
-
-        <div class="mt-10 grid gap-6 md:grid-cols-2">
-          <div class="support-card border-momo-200 reveal">
-            <p class="tag bg-momo-500">未就学のお子さま</p>
-            <h3 class="text-2xl font-extrabold text-momo-600 mt-3">児童発達支援</h3>
-            <p class="mt-1 text-sm font-bold">対象：0歳〜小学校入学前</p>
-            <p class="mt-4 leading-relaxed">遊びや生活の中で、コミュニケーションや身のまわりのことなど、日常の「できた！」を少しずつ増やしていきます。</p>
+    <!-- ===================== 支援内容（下部・樹脂デザイン） ===================== -->
+    <div class="bt-wrap">
+    <section id="support" class="bt-section" aria-labelledby="supportTitle">
+      <h2 id="supportTitle" class="bt-heading bt-heading-support">
+        <img src="images/bottom/heading-support.webp" alt="支援内容" width="760" height="216">
+      </h2>
+      <div class="bt-support-grid">
+        <article class="lw-card pink bt-panel bt-support reveal">
+          <img class="bt-support-icon" src="images/bottom/support-preschool.webp" alt="" width="300" height="291" loading="lazy">
+          <div class="bt-support-text">
+            <p class="bt-chip pink">未就学のお子さま</p>
+            <h3>児童発達支援</h3>
+            <p class="bt-target">対象：0歳〜小学校入学前</p>
+            <p>遊びや生活の中で、コミュニケーションや身のまわりのことなど、日常の「できた！」を少しずつ増やしていきます。</p>
           </div>
-          <div class="support-card border-leaf-100 reveal">
-            <p class="tag bg-leaf-500">小学生〜高校生</p>
-            <h3 class="text-2xl font-extrabold text-leaf-600 mt-3">放課後等デイサービス</h3>
-            <p class="mt-1 text-sm font-bold">対象：小学1年生〜高校3年生</p>
-            <p class="mt-4 leading-relaxed">放課後や長期休みに、学習・運動・体験活動を通して、社会性や自立に向けた力を育てます。</p>
+        </article>
+        <article class="lw-card green bt-panel bt-support reveal">
+          <img class="bt-support-icon" src="images/bottom/support-afterschool.webp" alt="" width="298" height="300" loading="lazy">
+          <div class="bt-support-text">
+            <p class="bt-chip green">小学生〜高校生</p>
+            <h3>放課後等デイサービス</h3>
+            <p class="bt-target">対象：小学1年生〜高校3年生</p>
+            <p>放課後や長期休みに、学習・運動・体験活動を通して、社会性や自立に向けた力を育てます。</p>
           </div>
-        </div>
+        </article>
       </div>
     </section>
 
-    <!-- ===================== お知らせ ===================== -->
-    <section id="news" class="scroll-mt-24 py-16 md:py-24 bg-white/70">
-      <div class="mx-auto max-w-4xl px-4">
-        <div class="section-title">
-          <p class="en">NEWS</p>
-          <h2><span class="puffy puffy-pink">お知らせ</span></h2>
-        </div>
-        <!-- お知らせは <li> を上に追加していくだけで更新できます -->
-        <ul class="mt-10 divide-y divide-momo-100 rounded-3xl bg-white shadow-sm ring-1 ring-momo-100">
-          <li class="news-item">
+    <!-- ===================== お知らせ（下部・樹脂デザイン） ===================== -->
+    <section id="news" class="bt-section" aria-labelledby="newsTitle">
+      <div class="bt-heading-row">
+        <img class="bt-heading-side" src="images/bottom/news-megaphone.webp" alt="" width="155" height="160" loading="lazy">
+        <h2 id="newsTitle" class="bt-heading bt-heading-news">
+          <img src="images/bottom/heading-news.webp" alt="お知らせ" width="720" height="202">
+        </h2>
+      </div>
+      <div class="lw-card pink bt-panel bt-news-panel">
+        <!-- お知らせは <li> を上に追加していくだけで更新できます（内容は現在の仮掲載のまま） -->
+        <ul class="bt-news-list">
+          <li>
             <time datetime="2026-12-09">2026.12.09</time>
-            <span class="news-tag bg-momo-500">お知らせ</span>
+            <span class="bt-chip pink">お知らせ</span>
             <p>ホームページを公開しました。</p>
           </li>
-          <li class="news-item">
+          <li>
             <time datetime="2026-12-01">2026.12.01</time>
-            <span class="news-tag bg-leaf-500">見学</span>
+            <span class="bt-chip green">見学</span>
             <p>見学・ご相談を随時受け付けています。お気軽にお問い合わせください。</p>
           </li>
         </ul>
+        <p class="bt-note">※ 掲載中のお知らせは確認用の仮の内容です。</p>
       </div>
     </section>
 
-    <!-- ===================== アクセス ===================== -->
-    <section id="access" class="scroll-mt-24 py-16 md:py-24">
-      <div class="mx-auto max-w-6xl px-4">
-        <div class="section-title">
-          <p class="en">ACCESS</p>
-          <h2><span class="puffy puffy-pink">アクセス</span></h2>
-        </div>
-
-        <div class="mt-10 grid gap-8 lg:grid-cols-2 items-start">
-          <dl class="access-table rounded-3xl bg-white p-6 md:p-8 shadow-sm ring-1 ring-momo-100">
+    <!-- ===================== アクセス（下部・樹脂デザイン） ===================== -->
+    <section id="access" class="bt-section" aria-labelledby="accessTitle">
+      <h2 id="accessTitle" class="bt-heading bt-heading-access">
+        <img src="images/bottom/heading-access.webp" alt="アクセス" width="680" height="232">
+      </h2>
+      <div class="bt-access-grid">
+        <div class="lw-card blue bt-panel bt-access-info">
+          <img class="bt-pin" src="images/bottom/access-pin.webp" alt="" width="150" height="180" loading="lazy">
+          <dl class="bt-dl">
             <div><dt>施設名</dt><dd>ももパーク</dd></div>
-            <div><dt>サービス</dt><dd>児童発達支援・放課後等デイサービス</dd></div>
+            <div><dt>サービス</dt><dd>児童発達支援・<wbr>放課後等デイサービス</dd></div>
             <div><dt>所在地</dt><dd>大阪府大阪市旭区生江2-3-29<br>アビリティダイワ1階</dd></div>
             <div><dt>営業日</dt><dd>月曜日〜土曜日</dd></div>
             <div><dt>対象</dt><dd>0歳〜高校3年生</dd></div>
             <div><dt>送迎</dt><dd>あり</dd></div>
           </dl>
-          <div class="overflow-hidden rounded-3xl shadow-sm ring-1 ring-momo-100 bg-white aspect-[4/3]">
+        </div>
+        <div class="lw-card blue bt-panel bt-access-map">
+          <div class="bt-map">
             <iframe
               title="ももパークの地図"
               src="https://maps.google.com/maps?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%97%AD%E5%8C%BA%E7%94%9F%E6%B1%9F2-3-29&z=16&output=embed"
-              class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===================== お問い合わせ ===================== -->
-    <section id="contact" class="scroll-mt-24 px-4 pb-20">
-      <div class="contact-box mx-auto max-w-4xl rounded-[2.5rem] px-6 py-12 md:p-14 text-center text-white">
-        <p class="font-bold">まずはお気軽に</p>
-        <h2 class="mt-2 text-2xl md:text-4xl font-extrabold">見学・ご相談 受付中！</h2>
-        <p class="mt-4 leading-relaxed text-white/95">ご利用の流れや受給者証のことなど、<br class="sm:hidden">どんなことでもご相談ください。</p>
-        <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-          <!-- TODO: 電話番号が決まったら href="tel:..." と表示を差し替え -->
-          <a href="#contact" class="contact-btn text-momo-600">
-            <span aria-hidden="true">📞</span>
-            <span><small class="block text-xs">お電話</small>000-000-0000（準備中）</span>
-          </a>
-          <!-- TODO: お問い合わせフォーム or メールアドレスに差し替え -->
-          <a href="#contact" class="contact-btn text-leaf-600">
-            <span aria-hidden="true">✉️</span>
-            <span><small class="block text-xs">メール・フォーム</small>準備中</span>
-          </a>
+    <!-- ===================== 見学・ご相談（下部・樹脂デザイン） ===================== -->
+    <section id="contact" class="bt-section bt-contact-section" aria-labelledby="contactTitle">
+      <div class="lw-card pink bt-panel bt-contact">
+        <p class="bt-eyebrow">まずはお気軽に</p>
+        <h2 id="contactTitle" class="bt-heading bt-heading-contact">
+          <img src="images/bottom/heading-contact.webp" alt="見学・ご相談" width="900" height="196">
+        </h2>
+        <p class="bt-status">受付中！</p>
+        <p class="bt-contact-body"><span class="ph">ご利用の流れや受給者証のことなど、</span><span class="ph">どんなことでもご相談ください。</span></p>
+        <div class="bt-actions">
+          <!-- TODO: 電話番号が決まったら <a href="tel:..."> に差し替え（今は未確定のため非リンク） -->
+          <div class="bt-action">
+            <span class="img-button pink is-pending bt-btn"><img src="images/bottom/contact-phone.webp" alt="" width="120" height="120">お電話</span>
+            <small>電話番号は準備中です</small>
+          </div>
+          <!-- TODO: お問い合わせフォーム／メールが決まったら <a href="..."> に差し替え（今は未確定のため非リンク） -->
+          <div class="bt-action">
+            <span class="img-button green is-pending bt-btn"><img src="images/bottom/contact-mail.webp" alt="" width="120" height="96">お問い合わせ</span>
+            <small>メール・フォームは準備中です</small>
+          </div>
         </div>
-        <p class="mt-6 text-sm text-white/90">受付：月曜日〜土曜日</p>
+        <p class="bt-hours">受付：月曜日〜土曜日</p>
       </div>
     </section>
+    </div>
   </main>
 
-  <!-- ===================== フッター ===================== -->
-  <footer class="bg-cocoa text-white">
-    <div class="mx-auto max-w-6xl px-4 py-10 grid gap-6 md:grid-cols-2 items-center">
-      <div>
-        <p class="logo-text text-3xl font-extrabold"><span class="text-momo-200">もも</span>パーク</p>
-        <p class="mt-2 text-sm text-white/80">児童発達支援・放課後等デイサービス</p>
-        <p class="mt-2 text-sm text-white/80">大阪府大阪市旭区生江2-3-29 アビリティダイワ1階</p>
-      </div>
-      <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm md:justify-end">
-        <li><a class="hover:underline" href="#features">ももパークの特長</a></li>
-        <li><a class="hover:underline" href="#activities">活動紹介</a></li>
-        <li><a class="hover:underline" href="#support">支援内容</a></li>
-        <li><a class="hover:underline" href="#news">お知らせ</a></li>
-        <li><a class="hover:underline" href="#access">アクセス</a></li>
+  <!-- ===================== フッター（下部・樹脂デザイン） ===================== -->
+  <footer class="bt-footer">
+    <a href="#top" class="bt-footer-logo" aria-label="ももパーク トップへ">
+      <img src="images/top/resin-logo.webp" alt="ももパーク" width="640" height="159" loading="lazy">
+    </a>
+    <p class="bt-footer-service">児童発達支援・放課後等デイサービス</p>
+    <p class="bt-footer-addr">大阪府大阪市旭区生江2-3-29 アビリティダイワ1階</p>
+    <nav aria-label="フッターメニュー">
+      <ul class="bt-footer-nav">
+        <li><a href="#features">ももパークの特長</a></li>
+        <li><a href="#activities">活動紹介</a></li>
+        <li><a href="#support">支援内容</a></li>
+        <li><a href="#news">お知らせ</a></li>
+        <li><a href="#access">アクセス</a></li>
       </ul>
-    </div>
-    <p class="border-t border-white/10 py-4 text-center text-xs text-white/60">&copy; <span id="year">2026</span> ももパーク</p>
+    </nav>
+    <p class="bt-copy">&copy; <span id="year">2026</span> ももパーク</p>
   </footer>
 
   <!-- スマホ用 固定ボタン -->

@@ -427,3 +427,17 @@
   }
 }
 @media (prefers-reduced-motion: reduce) { .img-button { transition: none; } }
+
+/* ---- ヒーローのボタン：文字は常に1行。並ばない幅では自動で2段に ---- */
+.mp-cta-row .img-button { flex-wrap: nowrap; white-space: nowrap; }
+@media (max-width: 1199px) {
+  .mp-cta-row { flex-wrap: wrap; }
+  .mp-cta-row .img-button {
+    flex: 1 1 auto; width: auto; min-width: 0;
+    --h: 62px; --capr: .55; line-height: 1.2; white-space: nowrap;
+    font-size: clamp(16px, 1.8vw, 18px); padding-inline: 10px;
+  }
+}
+@media (max-width: 767px) {
+  .mp-cta-row .img-button { --h: 60px; --capr: .5; font-size: clamp(16px, 4.4vw, 18px); white-space: nowrap; }
+}
