@@ -89,17 +89,9 @@
 .bt-hours { margin-top: 16px !important; font-weight: 700; font-size: 15px; }
 
 /* ---------- LINEボタンとQR ---------- */
-.bt-actions { align-items: center; }
+.bt-actions { justify-content: center; align-items: flex-start; }
 .bt-btn .bt-chat { width: 30px; height: 27px; flex: none; filter: drop-shadow(0 1px 2px rgba(0,0,0,.25)); }
 a.bt-btn { cursor: pointer; }
-.bt-qr { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; }
-.bt-qr img {
-  display: block; width: 156px; height: 156px;           /* 元画像312pxのちょうど半分：QRは加工せず縮小表示のみ */
-  background: #fff; border: 1px solid #d9d2c8; border-radius: 4px;
-  image-rendering: auto;
-}
-.bt-qr figcaption { font-size: 13px; font-weight: 700; line-height: 1.5; color: #8a6a55; text-align: center; }
-@media (max-width: 767px) { .bt-qr { display: none; } }
 
 /* ---------- フッター（クリーム＋草花） ---------- */
 .bt-footer {
