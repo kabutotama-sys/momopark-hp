@@ -142,6 +142,8 @@
 .lw-act-cta .img-button.is-pending { opacity: .82; filter: saturate(.85); }
 .lw-act-cta .img-button.is-pending:hover { transform: none; }
 .lw-act-cta small { font-size: 13px; font-weight: 700; color: #8a6a55; }
+/* 「活動の様子を見る」を一時的に非表示（#activities の is-cta-hidden を外すと元に戻ります） */
+.lw-activities.is-cta-hidden .lw-act-cta { display: none; }
 
 /* 矢印・ページ点：横送りになる幅でだけ表示 */
 .lw-arrow, .lw-dots, .lw-swipe-hint { display: none; }
