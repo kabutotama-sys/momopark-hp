@@ -14,6 +14,9 @@
 - `favicon.ico`, `images/favicon-32.png`, `images/icon-192.png`, `images/apple-touch-icon.png` … タブ・ホーム画面のアイコン
 - `images/og-image.jpg` … LINE・SNS で URL を送ったときの共有画像（1200×630）
 - `CNAME` … GitHub Pages で momopark.jp を使うための設定
+- `robots.txt`, `sitemap.xml` … 検索エンジン向けの案内とページ一覧
+- `.nojekyll` … GitHub Pages でファイルをそのまま配信するための設定
+- `googlee6ee4fd92389200f.html` … Google Search Console の所有権確認用（**削除しないこと**。消すと確認が外れます）
 
 ## 写真の差し替え方
 - トップの丸い写真：`figure.mp-photo-main` / `figure.mp-photo-sub` の中身を `<img src="images/xxx.webp" alt="説明">` に置き換え
